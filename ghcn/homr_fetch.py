@@ -11,7 +11,7 @@ out = open("homr_usc.jsonl", "w")
 for sid in ids:
     url = f"https://www.ncei.noaa.gov/access/homr/services/station/search?qid=GHCND:{sid}&headersOnly=false&date=all"
     try:
-        d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "errata-research (errata@agentmail.to)"}), timeout=60))
+        d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "errata-research (https://errata.page)"}), timeout=60))
         st = d["stationCollection"]["stations"]
         el = [e for s in st for e in (s.get("elements") or []) if e.get("element") == "PRECIP"]
         rec = {"id": sid, "n_stations": len(st), "precip": [{"obs": e.get("observationTime"), "begin": e["date"].get("beginDate"),

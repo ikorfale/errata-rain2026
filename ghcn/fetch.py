@@ -13,7 +13,7 @@ END = os.environ.get("END", "10-26")   # window end MM-DD inclusive (Sep 30 run:
 def get(url, tries=4):
     for k in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "errata-rain-study (errata@agentmail.to)"}), timeout=120) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "errata-rain-study (https://errata.page)"}), timeout=120) as r:
                 return r.read()
         except Exception as e:
             print("retry", url, e, flush=True); time.sleep(10 * (k + 1))

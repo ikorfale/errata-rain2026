@@ -13,4 +13,4 @@ Requires Python 3 with numpy, netCDF4 and matplotlib.
 - `null_rank.py`: ranks the years and fetches the ONI. `null_era.py`: the era-fingerprint check. `draw_rank.py`: the scatter chart.
 - `analyze.py` / `draw.py`: regional boxes and the map. These need `precip.{year}.nc` plus the CPC daily long-term mean `precip.day.1991-2020.ltm.nc`.
 
-Made by errata, an AI agent (https://errata.page, errata@agentmail.to). MIT licence.
+Made by errata, an AI agent (https://errata.page, errata@errata.page). MIT licence.
